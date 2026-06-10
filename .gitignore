@@ -1,0 +1,13 @@
+node_modules
+dist
+dev-dist
+*.local
+*.log
+.DS_Store
+.vercel
+.env
+.env.*
+
+# build artifacts
+*.apk
+android/local.properties
